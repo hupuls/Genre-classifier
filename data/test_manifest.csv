@@ -1,0 +1,51 @@
+path,genre,artist,title,source_url,label_reason
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 01 First Movement.mp3.mp3,classical,,Achachak - 01 First Movement.mp3,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 01 Mother.mp3,classical,,Achachak - 01 Mother,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 02 Mystery.mp3,classical,,Achachak - 02 Mystery,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 02-Second_Movement.mp3.mp3,classical,,Achachak - 02-Second_Movement.mp3,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 04-Fourth_Movement.mp3.mp3,classical,,Achachak - 04-Fourth_Movement.mp3,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - 4th Movement 31.mp3.mp3,classical,,Achachak - 4th Movement 31.mp3,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Achachak - Third Movement.mp3,classical,,Achachak - Third Movement,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Megatone - Black and White 01.mp3,classical,,Megatone - Black and White 01,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Megatone - Black and White 04.mp3,classical,,Megatone - Black and White 04,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/classical/Megatone - Black and White 12.mp3,classical,,Megatone - Black and White 12,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Brakhage - 40th Mantra (Instrumental).mp3,hiphop,,Brakhage - 40th Mantra (Instrumental),,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Brakhage - No Coincidence (Instrumental).mp3,hiphop,,Brakhage - No Coincidence (Instrumental),,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Brakhage - This Love.mp3,hiphop,,Brakhage - This Love,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/CODESCORN - shopogolichka.mp3,hiphop,,CODESCORN - shopogolichka,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Eaters - Eaters In Coffeeshops Mix 1.mp3,hiphop,,Eaters - Eaters In Coffeeshops Mix 1,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Joint C Beat Laboratory - About Tanya.mp3,hiphop,,Joint C Beat Laboratory - About Tanya,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Joint C Beat Laboratory - Back in to the Toxic.mp3,hiphop,,Joint C Beat Laboratory - Back in to the Toxic,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Joint C Beat Laboratory - God will Kill Me Anyway.mp3,hiphop,,Joint C Beat Laboratory - God will Kill Me Anyway,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Joint C Beat Laboratory - In the Sky.mp3,hiphop,,Joint C Beat Laboratory - In the Sky,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/hiphop/Joint C Beat Laboratory - Ra.mp3,hiphop,,Joint C Beat Laboratory - Ra,,Manually selected and categorized
+"/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/Ehran Elisha, Harold Rubin and Haim Elisha - The Father, The Son, and The Harold Rubin.mp3",jazz,,"Ehran Elisha, Harold Rubin and Haim Elisha - The Father, The Son, and The Harold Rubin",,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/Jazz at Mladost Club - Blue bossa.mp3,jazz,,Jazz at Mladost Club - Blue bossa,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/Jazz at Mladost Club - Konflikt.mp3,jazz,,Jazz at Mladost Club - Konflikt,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/Sid Peacock - Multiple injuries.mp3,jazz,,Sid Peacock - Multiple injuries,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/Sid Peacock - Want.mp3,jazz,,Sid Peacock - Want,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/VibeDepot - Dreamy Jazz Music.mp3,jazz,,VibeDepot - Dreamy Jazz Music,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/VibeDepot - Jazz Night.mp3,jazz,,VibeDepot - Jazz Night,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/VibeDepot - Positive Jazz Music.mp3,jazz,,VibeDepot - Positive Jazz Music,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/VibeDepot - Slow Music.mp3,jazz,,VibeDepot - Slow Music,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/jazz/VibeDepot - Slow.mp3,jazz,,VibeDepot - Slow,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Adeline Yeo (HP) - 사랑의 빈도.mp3,pop,,Adeline Yeo (HP) - 사랑의 빈도,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Adeline Yeo (HP) - 在你离开后 (ZaiNiLiKaiHou).mp3,pop,,Adeline Yeo (HP) - 在你离开后 (ZaiNiLiKaiHou),,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Adeline Yeo (HP) - 梦中的你 (Meng Zhong De Ni).mp3,pop,,Adeline Yeo (HP) - 梦中的你 (Meng Zhong De Ni),,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Dr Sparkles - How to Write an 80s Sitcom.mp3,pop,,Dr Sparkles - How to Write an 80s Sitcom,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Ergo Phizmiz and the Midnight Florists - Encore Une Fois.mp3,pop,,Ergo Phizmiz and the Midnight Florists - Encore Une Fois,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Ergo Phizmiz and the Midnight Florists - Mambo No 5.mp3,pop,,Ergo Phizmiz and the Midnight Florists - Mambo No 5,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Simon Mathewson - As I Left Her Room.mp3,pop,,Simon Mathewson - As I Left Her Room,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Simon Mathewson - Bottle of Beer.mp3,pop,,Simon Mathewson - Bottle of Beer,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/The Pop Winds - Owl Eyes.mp3,pop,,The Pop Winds - Owl Eyes,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/pop/Zane Little - Ill-Fated Fantasy.mp3,pop,,Zane Little - Ill-Fated Fantasy,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Here Comes A Big Black Cloud!! - Death March.mp3,rock,,Here Comes A Big Black Cloud!! - Death March,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Here Comes A Big Black Cloud!! - Psychic Violence.mp3,rock,,Here Comes A Big Black Cloud!! - Psychic Violence,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Here Comes A Big Black Cloud!! - Scrilla.mp3,rock,,Here Comes A Big Black Cloud!! - Scrilla,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Here Comes A Big Black Cloud!! - The Fly Pt. II.mp3,rock,,Here Comes A Big Black Cloud!! - The Fly Pt. II,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Here Comes A Big Black Cloud!! - Vietnam.mp3,rock,,Here Comes A Big Black Cloud!! - Vietnam,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Rod - Inner Guitars.mp3,rock,,Rod - Inner Guitars,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Rod - Inner Rhythm.mp3,rock,,Rod - Inner Rhythm,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Rod - Sursaut.mp3,rock,,Rod - Sursaut,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Rod - Tempest In My Head.mp3,rock,,Rod - Tempest In My Head,,Manually selected and categorized
+/content/drive/MyDrive/CS441_Genre_Project/data/test_audio/rock/Rod - The River Of The Dream.mp3,rock,,Rod - The River Of The Dream,,Manually selected and categorized
